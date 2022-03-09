@@ -1,1 +1,1 @@
-dsf
+endpointL $(aws)/cringe = (www-urlencoded) => 
